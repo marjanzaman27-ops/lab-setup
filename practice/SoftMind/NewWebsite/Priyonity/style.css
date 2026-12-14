@@ -1,0 +1,27 @@
+.one {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    z-index: 40;
+}
+
+.two {
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    z-index: 30;
+}
+
+.three {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+    z-index: -20;
+}
