@@ -113,3 +113,34 @@
     color: #00C6F0;
     display: block;
 }
+
+.menu {
+    text-align: right;
+}
+
+.menu ul li {
+    /*list-style: none;
+    float: left;*/
+    display: inline-block;
+    line-height: 45px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    background-color: #BBBBBB;
+    padding: 5px 10px;
+    margin: 0px 5px;
+    color: #fff;
+}
+
+.menu ul li a:hover {
+    color: #000;
+}
+
+#active {
+    background-color: #00C6F0;
+}
+
+#active:hover {
+    color: #fff;
+}
